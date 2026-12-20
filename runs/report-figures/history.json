@@ -1,0 +1,172 @@
+[
+  {
+    "epoch": 1,
+    "stage": "fc",
+    "stage_epoch": 1,
+    "train": {
+      "loss": 0.19043074660581596,
+      "accuracy": 0.9301541425818882,
+      "sensitivity": 0.9324675324675324,
+      "specificity": 0.9235074626865671
+    },
+    "val": {
+      "loss": 0.11030003107558387,
+      "accuracy": 0.9508670520231214,
+      "sensitivity": 0.9376623376623376,
+      "specificity": 0.9888059701492538
+    }
+  },
+  {
+    "epoch": 2,
+    "stage": "fc",
+    "stage_epoch": 2,
+    "train": {
+      "loss": 0.12028508707204272,
+      "accuracy": 0.9544797687861272,
+      "sensitivity": 0.9538961038961039,
+      "specificity": 0.9561567164179104
+    },
+    "val": {
+      "loss": 0.09304119006939308,
+      "accuracy": 0.9701348747591522,
+      "sensitivity": 0.964935064935065,
+      "specificity": 0.9850746268656716
+    }
+  },
+  {
+    "epoch": 3,
+    "stage": "fc",
+    "stage_epoch": 3,
+    "train": {
+      "loss": 0.1036670510112061,
+      "accuracy": 0.9621868978805395,
+      "sensitivity": 0.9597402597402598,
+      "specificity": 0.9692164179104478
+    },
+    "val": {
+      "loss": 0.09197979115775186,
+      "accuracy": 0.953757225433526,
+      "sensitivity": 0.938961038961039,
+      "specificity": 0.996268656716418
+    }
+  },
+  {
+    "epoch": 4,
+    "stage": "fc",
+    "stage_epoch": 4,
+    "train": {
+      "loss": 0.09246348572829573,
+      "accuracy": 0.9638728323699421,
+      "sensitivity": 0.9607142857142857,
+      "specificity": 0.9729477611940298
+    },
+    "val": {
+      "loss": 0.10918953920493926,
+      "accuracy": 0.9393063583815029,
+      "sensitivity": 0.9194805194805195,
+      "specificity": 0.996268656716418
+    }
+  },
+  {
+    "epoch": 5,
+    "stage": "fc",
+    "stage_epoch": 5,
+    "train": {
+      "loss": 0.09556866394425022,
+      "accuracy": 0.9648362235067437,
+      "sensitivity": 0.9626623376623377,
+      "specificity": 0.9710820895522388
+    },
+    "val": {
+      "loss": 0.10275125880074311,
+      "accuracy": 0.9421965317919075,
+      "sensitivity": 0.9233766233766234,
+      "specificity": 0.996268656716418
+    }
+  },
+  {
+    "epoch": 6,
+    "stage": "layer4+fc",
+    "stage_epoch": 1,
+    "train": {
+      "loss": 0.1928046395608352,
+      "accuracy": 0.9453275529865125,
+      "sensitivity": 0.9483766233766234,
+      "specificity": 0.9365671641791045
+    },
+    "val": {
+      "loss": 0.058280485643597016,
+      "accuracy": 0.9701348747591522,
+      "sensitivity": 0.9597402597402598,
+      "specificity": 1.0
+    }
+  },
+  {
+    "epoch": 7,
+    "stage": "layer4+fc",
+    "stage_epoch": 2,
+    "train": {
+      "loss": 0.04823140710800923,
+      "accuracy": 0.9824181117533719,
+      "sensitivity": 0.9818181818181818,
+      "specificity": 0.9841417910447762
+    },
+    "val": {
+      "loss": 0.04888166517840604,
+      "accuracy": 0.9759152215799615,
+      "sensitivity": 0.9714285714285714,
+      "specificity": 0.9888059701492538
+    }
+  },
+  {
+    "epoch": 8,
+    "stage": "layer4+fc",
+    "stage_epoch": 3,
+    "train": {
+      "loss": 0.034732916405854894,
+      "accuracy": 0.9879576107899807,
+      "sensitivity": 0.9886363636363636,
+      "specificity": 0.9860074626865671
+    },
+    "val": {
+      "loss": 0.05227830950657115,
+      "accuracy": 0.9797687861271677,
+      "sensitivity": 0.9766233766233766,
+      "specificity": 0.9888059701492538
+    }
+  },
+  {
+    "epoch": 9,
+    "stage": "layer4+fc",
+    "stage_epoch": 4,
+    "train": {
+      "loss": 0.030626328727098626,
+      "accuracy": 0.9886801541425819,
+      "sensitivity": 0.9886363636363636,
+      "specificity": 0.9888059701492538
+    },
+    "val": {
+      "loss": 0.055268142420936896,
+      "accuracy": 0.9739884393063584,
+      "sensitivity": 0.9688311688311688,
+      "specificity": 0.9888059701492538
+    }
+  },
+  {
+    "epoch": 10,
+    "stage": "layer4+fc",
+    "stage_epoch": 5,
+    "train": {
+      "loss": 0.016632155033134692,
+      "accuracy": 0.9944605009633911,
+      "sensitivity": 0.9941558441558441,
+      "specificity": 0.9953358208955224
+    },
+    "val": {
+      "loss": 0.037122756470365365,
+      "accuracy": 0.9865125240847784,
+      "sensitivity": 0.987012987012987,
+      "specificity": 0.9850746268656716
+    }
+  }
+]

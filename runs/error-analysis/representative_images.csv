@@ -1,0 +1,11 @@
+filepath,outcome,rank_by_probability,p_pneumonia
+data/chest_xray/test/PNEUMONIA/person16_virus_47.jpeg,TP,1,0.8127517104148865
+data/chest_xray/test/PNEUMONIA/person22_virus_55.jpeg,TP,195,0.9999998807907104
+data/chest_xray/test/PNEUMONIA/person99_bacteria_473.jpeg,TP,389,1.0
+data/chest_xray/test/NORMAL/NORMAL2-IM-0033-0001.jpeg,TN,1,2.539053411965142e-07
+data/chest_xray/test/NORMAL/NORMAL2-IM-0207-0001.jpeg,TN,62,0.017136072739958763
+data/chest_xray/test/NORMAL/NORMAL2-IM-0092-0001.jpeg,TN,123,0.49431413412094116
+data/chest_xray/test/NORMAL/NORMAL2-IM-0107-0001.jpeg,FP,1,0.5193384885787964
+data/chest_xray/test/NORMAL/NORMAL2-IM-0322-0001.jpeg,FP,56,0.994746744632721
+data/chest_xray/test/NORMAL/NORMAL2-IM-0252-0001.jpeg,FP,111,1.0
+data/chest_xray/test/PNEUMONIA/person154_bacteria_728.jpeg,FN,1,0.09634831547737122

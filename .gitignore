@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Dataset và dữ liệu xử lý
+data/
+*.zip
+*.7z
+*.rar
+
+# Checkpoint mô hình
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# File Cloudflare và cấu hình riêng
+cloudflared.exe
+config.yml
+config.yaml
+.cloudflared/
+
+# File tạm
+*.log
+tmp/
+temp/
+
+# Kết quả sinh tự động
+runs/gradcam/
+runs/error-analysis/predictions/.vscode/uvicorn-log.json
+
+.vscode/uvicorn-log.json

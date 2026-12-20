@@ -1,0 +1,32 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chest X-ray: FastAPI",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "C:\\Users\\Windows\\anaconda3\\envs\\chest_xray_ai\\python.exe",
+      "module": "uvicorn",
+      "args": [
+        "backend.main:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--log-config",
+        "${workspaceFolder}/.vscode/uvicorn-log.json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "serverReadyAction": {
+        "pattern": "Uvicorn running on (http://127\\.0\\.0\\.1:8000)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
